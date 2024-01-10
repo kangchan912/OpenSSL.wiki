@@ -22,9 +22,9 @@
 
 `make`
 
-씨발
-
 `sudo make install`
+
+### Using in Ubuntu
 
 ``
 
