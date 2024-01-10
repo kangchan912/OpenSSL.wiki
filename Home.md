@@ -12,6 +12,8 @@ Download make and make install in Ubuntu
 
 `sudo apt-get install build-essential`
 
+Install OpenSSL with KCMVP in Ubuntu and go to Downloads folder
+
 OpenSSL Download Procedure
 
 `tar -zxvf openssl-1.0.2o_with_KCMVP.tar.gz`
