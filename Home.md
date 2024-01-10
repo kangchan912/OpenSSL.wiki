@@ -2,7 +2,7 @@
 
 ## Ubuntu 14.04 32bit
 
-`Install build-essential`
+### Install build-essential
 
 `suao apt-get remove openssl`
 
