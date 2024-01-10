@@ -4,11 +4,15 @@
 
 ### Install build-essential
 
-remove OpenSSL without KCMVP in Ubuntu
+Remove OpenSSL without KCMVP in Ubuntu
 
 `suao apt-get remove openssl`
 
+Download make and make install in Ubuntu
+
 `sudo apt-get install build-essential`
+
+OpenSSL Download Procedure
 
 `tar -zxvf openssl-1.0.2o_with_KCMVP.tar.gz`
 
