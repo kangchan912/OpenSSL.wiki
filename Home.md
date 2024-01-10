@@ -2,7 +2,7 @@
 
 ## Ubuntu 14.04 32bit
 
-### Install build-essential
+Install build-essential
 
 Remove OpenSSL without KCMVP in Ubuntu
 
