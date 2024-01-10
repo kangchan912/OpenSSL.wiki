@@ -1,6 +1,8 @@
 # OpenSSL & MbedTLS Install and Use
 
-## Ubuntu 14.04 32bit
+## OpenSSL Installing
+
+### in Ubuntu 14.04 32bit
 
 Install build-essential
 
@@ -32,8 +34,14 @@ OpenSSL Download Procedure
 
 `sudo make install`
 
-### Using in Ubuntu
+## OpenSSL Using
+
+### in Ubuntu 14.04 32bit
 
 ``
+
+## MbedTLS Installing
+
+### in Ubuntu 
 
 ``
