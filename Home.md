@@ -5,6 +5,7 @@
 ### Install build-essential
 
 remove OpenSSL without KCMVP in Ubuntu
+
 `suao apt-get remove openssl`
 
 `sudo apt-get install build-essential`
