@@ -44,12 +44,18 @@ Make CA
 >
 >`cd ca`
 >
+
+Directory 'ca'
+
 >`openssl ecparam -out ca.key -name prime256v1 -genkey`
 >
 >`openssl req -x509 -new -key ca.key -out ca.crt -outform PEM -days 365`
 >
 >`cd ../client`
 >
+
+Directory 'client'
+
 >`openssl ecparam -out client.key -name prime256v1 -genkey`
 >
 >`openssl req -new -nodes -key client.key -outform PEM -out client.csr`
@@ -58,6 +64,9 @@ Make CA
 >
 >`cd ../server`
 >
+
+Directory 'server'
+
 >`openssl ecparam -out server.key -name prime256v1 -genkey`
 >
 >`openssl req -new -nodes -key server.key -outform PEM -out server.csr`
