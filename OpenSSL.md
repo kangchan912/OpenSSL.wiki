@@ -63,6 +63,12 @@ Make CA
 >`openssl req -new -nodes -key server.key -outform PEM -out server.csr`
 >
 >`openssl x509 -days 365 -req -out server.crt -signkey server.key -CA ../ca/ca.crt -CAkey ../ca/ca.key -CAcreateserial -in server.csr`
->``
+
+Make Client and Server code
+
+>`gcc -o client client.c -lssl -lepowercrypto -lx509`
+
+참고로 라이브러리 추가에 순서가 중요한데 기억이 안나네;;
+
 >``
 >``
