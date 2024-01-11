@@ -19,9 +19,9 @@ Install OpenSSL with KCMVP in Ubuntu and go to Downloads folder
 OpenSSL Download Procedure
 
 >`tar -zxvf openssl-1.0.2o_with_KCMVP.tar.gz`
->``
+>
 >`cd openssl-1.0.2o`
->``
+>
 >`sudo cp KCMVP/libkdnamicrypto.so /usr/lib`
 >
 >`./config`
