@@ -32,6 +32,10 @@ MbedTLS Download Procedure
 > 
 > `sudo make install`
 
+or
+
+> `sudo apt-get install libmbedtls-dev`
+
 ## MbedTLS Using
 
 ### Ubuntu
