@@ -26,7 +26,9 @@ OpenSSL Download Procedure
 >
 >`./config`
 >
->`nano Makefile -> EX_LIBS= -ldl -lkdnamicrypto`
+>`nano Makefile` ->
+>
+>EX_LIBS= -ldl -lkdnamicrypto
 >
 >`export LD_LIBRARY_PATH=/usr/lib/libkdnamicrypto.so:$LD_LIBRARY_PATH`
 >
