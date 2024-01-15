@@ -79,30 +79,19 @@ MbedTLS Download Procedure
 
 Download libepowercrypto in Downloads Folder
 
-> 
 > `nano programs/Makefile` ->
 >
->LDFLAGS ?= -lepowercrypto ->
->
->LDFLAGS ?= -L/home/<user>/Downloads -lepowercrypto
+>LDFLAGS ?= -lepowercrypto -> LDFLAGS ?= -L/home/<user>/Downloads -lepowercrypto
 >
 > `nano tests/Makefile` ->
 >
->LDFLAGS ?= -lepowercrypto ->
->
->LDFLAGS ?= -L/home/<user>/Downloads -lepowercrypto
+>LDFLAGS ?= -lepowercrypto -> LDFLAGS ?= -L/home/<user>/Downloads -lepowercrypto
+
+If you have not a python
+
+> `sudo apt-get install python2.7`
 > 
-> ``
-> 
-> ``
-> 
-> ``
-> 
-> ``
-> 
-> ``
-> 
-> ``
+> `sudo ln -s /usr/bin/python2.7 /usr/bin/python2`
 
 ## MbedTLS Using
 
