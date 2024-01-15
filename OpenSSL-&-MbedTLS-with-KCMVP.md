@@ -66,17 +66,6 @@ Install MbedTLS without KCMVP in Ubuntu and go to Downloads folder
 > 
 > `curl -O https://tls.mbed.org/download/mbedtls-2.26.0-gpl.tgz`
 
-MbedTLS Download Procedure
-
-> `tar -zvxf mbedtls-2.26.0-gpl.tgz`
-> 
-> `cd mbedtls-2.26.0`
-> 
-> `make`
-> 
-> `sudo make install`
-> 
-
 Download libepowercrypto in Downloads Folder
 
 > `nano programs/Makefile` ->
@@ -92,6 +81,16 @@ If you have not a python
 > `sudo apt-get install python2.7`
 > 
 > `sudo ln -s /usr/bin/python2.7 /usr/bin/python2`
+
+MbedTLS Download Procedure
+
+> `tar -zvxf mbedtls-2.26.0-gpl.tgz`
+> 
+> `cd mbedtls-2.26.0`
+> 
+> `make`
+> 
+> `sudo make install`
 
 ## MbedTLS Using
 
