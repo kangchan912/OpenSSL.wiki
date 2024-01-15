@@ -98,4 +98,4 @@ MbedTLS Download Procedure
 
 ### Ubuntu
 
->``
+>`gcc -o server server.c -lmbedtls -lmbedcrypto -lmbedx509 -lepowercrypto`
