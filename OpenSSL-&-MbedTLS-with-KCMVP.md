@@ -69,7 +69,6 @@ Directory 'client'
 >`openssl x509 -days 365 -req -out client.crt -signkey client.key -CA ../ca/ca.crt -CAkey ../ca/ca.key -CAcreateserial -in client.csr`
 >
 >`cd ../server`
->
 
 Directory 'server'
 
@@ -82,6 +81,8 @@ Directory 'server'
 Make Client and Server code
 
 >`gcc -o client client.c -lssl  -lcrypto -lepowercrypto -ldl`
+>
+>`gcc -o server server.c -lssl  -lcrypto -lepowercrypto -ldl`
 
 # MbedTLS Install and Use
 
