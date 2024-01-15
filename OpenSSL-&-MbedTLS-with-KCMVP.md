@@ -80,9 +80,17 @@ MbedTLS Download Procedure
 Download libepowercrypto in Downloads Folder
 
 > 
-> `cd /home/<user>/Downloads`
+> `nano programs/Makefile` ->
 >
-> `cp libepowercrypto.so `
+>LDFLAGS ?= -lepowercrypto ->
+>
+>LDFLAGS ?= -L/home/<user>/Downloads -lepowercrypto
+>
+> `nano tests/Makefile` ->
+>
+>LDFLAGS ?= -lepowercrypto ->
+>
+>LDFLAGS ?= -L/home/<user>/Downloads -lepowercrypto
 > 
 > ``
 > 
