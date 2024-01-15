@@ -75,7 +75,7 @@ Directory 'server'
 
 Make Client and Server code
 
->`gcc -o client client.c -lssl -lepowercrypto -lx509`
+>`gcc -o client client.c -lssl  -lcrypto -lepowercrypto -lepowercrypto -ldl`
 
 참고로 라이브러리 추가에 순서가 중요한데 기억이 안나네;;
 
