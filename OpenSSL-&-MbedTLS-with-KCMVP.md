@@ -101,3 +101,5 @@ MbedTLS Download Procedure
 >`export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH`
 >
 >`gcc -o server server.c -lmbedtls -lmbedcrypto -lmbedx509 -lepowercrypto`
+>
+>`gcc -o client client.c -lmbedtls -lmbedx509 -lmbedcrypto -lepowercrypto`
