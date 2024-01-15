@@ -56,11 +56,12 @@ sudo apt-get install openssl libssl-dev
 
 openssl version
 
+> `nano sisco_ser/network/siscostackcfg.xml` -> (300)
 > 
-> ``
+> SISCO_2016_2048_SSL_B
 > 
-> ``
+> start client -> `.mvl/usr/client/cosi -r DeviceB`
 > 
-> ``
+> `iptables -I INPUT 1 -p tcp --dport 3782 -j ACCEPT`
 > 
-> ``
+> `iptables -I OUTPUT 1 -p tcp --dport 3782 -j ACCEPT`
