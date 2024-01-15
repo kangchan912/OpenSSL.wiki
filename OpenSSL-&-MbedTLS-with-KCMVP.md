@@ -79,9 +79,10 @@ MbedTLS Download Procedure
 
 Download libepowercrypto in Downloads Folder
 
-> `cp libepowercrypto.so `
 > 
 > `cd /home/<user>/Downloads`
+>
+> `cp libepowercrypto.so `
 > 
 > ``
 > 
