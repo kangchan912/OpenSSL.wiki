@@ -91,6 +91,8 @@ MbedTLS Download Procedure
 > `make`
 > 
 > `sudo make install`
+> 
+> `cp -r include/KDN/ /usr/local/include/mbedtls`
 
 ## MbedTLS Using
 
