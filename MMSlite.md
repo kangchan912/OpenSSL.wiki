@@ -49,10 +49,12 @@ Install MMSlite and in cmd/gnu_snap
 > Change the path to this : `/usr/sisco` => `${ROOT_DIR}/${DEVICE_NAME}`
 > 
 > `./init_device_a.sh` and `./init_device_b.sh`
+>
+>`CC_MODE=64 ./mmslite LINUX`
 
 Install MMSlite and in mvl/usr/scl_srvr
 
-> `nano /home/pin/mmslite/mvl/usr/scl_srvr/scl_srvr.c` -> (756, 763)
+> `nano /home/pin/mmslite/mvl/usr/scl_srvr/scl_srvr.c` -> (727, 734)
 > 
 > path /usr/sisco => /home/pin/mmslite_secure_6.4000/sisco_ser/
 >
@@ -60,7 +62,7 @@ Install MMSlite and in mvl/usr/scl_srvr
 
 Install MMSlite and in mvl/usr/client
 
-> `nano /home/pin/mmslite/mvl/usr/client/client.c` -> (711)
+> `nano /home/pin/mmslite/mvl/usr/client/client.c` -> (708, 731)
 > 
 > path /usr/sisco => /home/pin/mmslite_secure_6.4000/sisco_cli/
 > 
