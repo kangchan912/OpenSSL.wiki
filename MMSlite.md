@@ -6,7 +6,7 @@ Install dos2unix
 
 > `sudo apt-get install dos2unix`
 
-OpenSSL Installing
+OpenSSL Install
 
 > `sudo apt-get purge openssl libssl-dev`
 > 
@@ -22,7 +22,7 @@ Firewalld
 > 
 > `iptables -I OUTPUT 1 -p tcp --dport 3782 -j ACCEPT`
 
-Installing MMSlite
+Install MMSlite
 
 > `dos2unix mmslite_snap_thr.sh`
 > 
