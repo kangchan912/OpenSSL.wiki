@@ -1,11 +1,29 @@
 # MMSlite with KCMVP
 ## Installing and Using
-### In Ubuntu 20.04 64bit
+### Install In Ubuntu 20.04 64bit
 
 Install dos2unix
 
 > `sudo apt-get install dos2unix`
+
+OpenSSL Installing
+
+> `sudo apt-get purge openssl libssl-dev`
 > 
+> `sudo apt update`
+> 
+> `sudo apt-get install openssl libssl-dev`
+> 
+> `openssl version`
+
+Firewalld
+
+> `iptables -I INPUT 1 -p tcp --dport 3782 -j ACCEPT`
+> 
+> `iptables -I OUTPUT 1 -p tcp --dport 3782 -j ACCEPT`
+
+Installing MMSlite
+
 > `dos2unix mmslite_snap_thr.sh`
 > 
 > `nano cmd/gnu_snap/init_device_a.c` ->
@@ -45,23 +63,13 @@ Install dos2unix
 > void SSL_CTX_keylog_cb(const SSL *ssl, const char *line) { printf("%s\n", line); }
 > 
 > SSL_CTX_set_keylog_callback(ssl_ctx, SSL_CTX_keylog_cb);
-
-openssl install (change mbedtls)
-
-> `sudo apt-get purge openssl libssl-dev`
 > 
-> `sudo apt update`
-> 
-> `sudo apt-get install openssl libssl-dev`
-> 
-> `openssl version`
-
 > `nano sisco_ser/network/siscostackcfg.xml` -> (300)
 > 
 > SISCO_2016_2048_SSL_B
-> 
-> start client -> `.mvl/usr/client/cosi -r DeviceB`
-> 
-> `iptables -I INPUT 1 -p tcp --dport 3782 -j ACCEPT`
-> 
-> `iptables -I OUTPUT 1 -p tcp --dport 3782 -j ACCEPT`
+
+### Using In Ubuntu 20.04 64bit
+
+Start Client
+
+> `.mvl/usr/client/cosi -r DeviceB`
