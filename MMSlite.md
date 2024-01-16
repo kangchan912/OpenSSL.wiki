@@ -48,13 +48,13 @@ Install dos2unix
 
 openssl install (change mbedtls)
 
-sudo apt-get purge openssl libssl-dev
-
-sudo apt update
-
-sudo apt-get install openssl libssl-dev
-
-openssl version
+> `sudo apt-get purge openssl libssl-dev`
+> 
+> `sudo apt update`
+> 
+> `sudo apt-get install openssl libssl-dev`
+> 
+> `openssl version`
 
 > `nano sisco_ser/network/siscostackcfg.xml` -> (300)
 > 
