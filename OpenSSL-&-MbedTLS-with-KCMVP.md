@@ -1,6 +1,6 @@
-# OpenSSL & MbedTLS Install and Use
+# OpenSSL & MbedTLS with KCMVP Install and Use
 
-## OpenSSL Installing
+## OpenSSL with KCMVP Installing
 
 ### in Ubuntu 14.04 32bit
 
@@ -36,7 +36,7 @@ OpenSSL Download Procedure
 >
 >`sudo make install`
 
-## OpenSSL Using
+## OpenSSL with KCMVP Using
 
 ### in Ubuntu 14.04 32bit
 
@@ -84,11 +84,9 @@ Make Client and Server code
 >
 >`gcc -o server server.c -lssl  -lcrypto -lepowercrypto -ldl`
 
-# MbedTLS Install and Use
+## MbedTLS with KCMVP Installing
 
-## MbedTLS Installing
-
-### Ubuntu
+### Ubuntu 64bit
 
 Install build-essential
 
@@ -134,12 +132,62 @@ MbedTLS Download Procedure
 > 
 > `cp -r include/KDN/ /usr/local/include/mbedtls`
 
-## MbedTLS Using
+## MbedTLS with KCMVP Using
 
-### Ubuntu
+### Ubuntu 64bit
 
 >`export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH`
 >
 >`gcc -o server server.c -lmbedtls -lmbedcrypto -lmbedx509 -lepowercrypto`
 >
 >`gcc -o client client.c -lmbedtls -lmbedx509 -lmbedcrypto -lepowercrypto`
+
+#OpenSSL & MbedTLS without KCMVP Install and Use
+
+##OpenSSL Install
+
+###Ubuntu 64bit
+
+##OpenSSL Using
+
+###Ubuntu 64bit
+
+##MbedTLS Install
+
+###Ubuntu 64bit
+
+Install build-essential
+
+Remove MbedTLS without KCMVP in Ubuntu
+
+>`suao apt-get remove libmbedtls-dev`
+
+Download make and make install in Ubuntu
+
+> `sudo apt-get install build-essential` 
+
+Install MbedTLS without KCMVP in Ubuntu and go to Downloads folder
+
+> `wget https://tls.mbed.org/download/mbedtls-2.26.0-gpl.tgz`
+> 
+> or
+> 
+> `curl -O https://tls.mbed.org/download/mbedtls-2.26.0-gpl.tgz`
+
+MbedTLS Download Procedure
+
+> `tar -zvxf mbedtls-2.26.0-gpl.tgz`
+> 
+> `cd mbedtls-2.26.0`
+> 
+> `make`
+> 
+> `sudo make install`
+
+or
+
+> `sudo apt-get install libmbedtls-dev`
+
+## MbedTLS Using
+
+### Ubuntu 64bit
