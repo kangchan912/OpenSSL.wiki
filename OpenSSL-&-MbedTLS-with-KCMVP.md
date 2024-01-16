@@ -100,16 +100,14 @@ Download make and make install in Ubuntu
 
 > `sudo apt-get install build-essential` 
 
-Install MbedTLS without KCMVP in Ubuntu and go to Downloads folder
-
-> `wget https://tls.mbed.org/download/mbedtls-2.26.0-gpl.tgz`
-> 
-> or
-> 
-> `curl -O https://tls.mbed.org/download/mbedtls-2.26.0-gpl.tgz`
+Install MbedTLS with KCMVP in Ubuntu and go to Downloads folder
 
 Download libepowercrypto in Downloads Folder
 
+Copy and Paste libepowercrpto file in /usr/local/lib
+
+> `cp /home/pin/Downloads/libepowercrypto.so /usr/local/lib`
+>
 > `nano programs/Makefile` ->
 >
 >LDFLAGS ?= -lepowercrypto -> LDFLAGS ?= -L/home/<user>/Downloads -lepowercrypto
