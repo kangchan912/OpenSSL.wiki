@@ -50,7 +50,11 @@ Install MMSlite and in cmd/gnu_snap
 > 
 > `./init_device_a.sh` and `./init_device_b.sh`
 >
->`CC_MODE=64 ./mmslite LINUX`
+>`CC_MODE=64 ./mmslite_snap_thr.sh LINUX`
+
+If the following error occurs ->  sys/cdefs.h: No such file or directory
+
+> `sudo apt-get install g++-multilib libc6-dev-i386`
 
 Install MMSlite and in mvl/usr/scl_srvr
 
